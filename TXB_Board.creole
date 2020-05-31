@@ -1,0 +1,3 @@
+XB_Board jest to biblioteka funkcji które są podstawą prostego i łatwego do zaadoptowania systemu.
+Taki pseudo system przeznaczony jest do stosowania na mikrokontrolerach gdzie pamięć RAM jest odwzorowana liniowo, to znaczy że stosowany wskaźnik / adres pamięci jest tak samo traktowany jeśli wskazuje na pamięć RAM czy pamięć flash. Jedną z kwestii jaką brałem pod uwagę tworząc taki pseudo system jest wykorzystanie istniejących bibliotek obsługujących sprzęt / peryferia które zostały napisane na mikrokontrolery jedno rdzeniowe np STM32Fxxx bez RTOS.
+Na ten czas kiedy to piszę (31.05.2020r.) biblioteka jest testowana głównie na mikrokontrolerze ESP32, możliwości jakie udostępnia wymienię niżej w punktach. 
